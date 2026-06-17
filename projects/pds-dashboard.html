@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telangana PDS Shop Clustering Dashboard</title>
+
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    max-width:1000px;
+    margin:auto;
+    padding:40px;
+    line-height:1.8;
+}
+
+h1{
+    color:#bd5d38;
+}
+
+h2{
+    margin-top:40px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 20px;
+    background:#bd5d38;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin-right:10px;
+}
+
+.architecture{
+    background:#f4f4f4;
+    padding:20px;
+    border-radius:10px;
+    
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a href="../index.html"
+style="
+display:inline-block;
+margin-bottom:20px;
+text-decoration:none;
+background:#bd5d38;
+color:white;
+padding:10px 15px;
+border-radius:5px;">
+← Back to Portfolio
+</a>
+
+<h1>Telangana PDS Shop Clustering Dashboard</h1>
+
+
+<a href="https://github.com/TechMavenTanishka/Telangana-PDS-Clustering"
+class="btn"
+target="_blank">
+View Source Code
+</a>
+
+<h2>Problem Statement</h2>
+
+<p>
+Managing thousands of ration shops manually makes it difficult to identify
+underperforming shops, demand patterns, and resource allocation opportunities.
+This project uses Machine Learning clustering techniques to segment shops
+based on utilization, portability, and transaction behavior.
+</p>
+
+<h2>Architecture</h2>
+
+<div class="architecture">
+
+PDS Transaction Data <br>
+↓ <br>
+Data Cleaning & EDA <br>
+↓ <br>
+Feature Engineering <br>
+↓ <br>
+K-Means Clustering <br>
+↓ <br>
+DBSCAN Anomaly Detection <br>
+↓ <br>
+Interactive Streamlit Dashboard
+
+</div>
+
+<h2>Key Achievements</h2>
+
+<ul>
+<li>Analyzed 293,000+ PDS shops across Telangana</li>
+<li>Segmented shops into High Utilization, Low Activity, and Balanced clusters</li>
+<li>Detected anomalies using DBSCAN clustering</li>
+<li>Built district-wise and cluster-wise analytics dashboard</li>
+<li>Created geospatial visualization of shop distribution</li>
+<li>Implemented interactive filtering and download functionality</li>
+</ul>
+
+<h2>Tech Stack</h2>
+
+<p>
+Python • Scikit-Learn • K-Means • DBSCAN • Streamlit • Plotly • Pandas • NumPy
+</p>
+
+<h2>Project Screenshots</h2>
+
+<h3>Main Dashboard</h3>
+<img src="../assets/projects/pds/dashboard.png"
+style="width:100%;margin-bottom:20px;border-radius:10px;">
+
+<h3>Cluster Distribution</h3>
+<img src="../assets/projects/pds/cluster-distribution.png"
+style="width:100%;margin-bottom:20px;border-radius:10px;">
+
+<h3>Geo Cluster Visualization</h3>
+<img src="../assets/projects/pds/geo-clusters.png"
+style="width:100%;margin-bottom:20px;border-radius:10px;">
+
+<h3>Anomaly Detection</h3>
+<img src="../assets/projects/pds/anomaly-detection.png"
+style="width:100%;margin-bottom:20px;border-radius:10px;">
+
+<h3>Low Performing Shops</h3>
+<img src="../assets/projects/pds/low-performing-shops.png"
+style="width:100%;margin-bottom:20px;border-radius:10px;">
+
+<h3>District Analysis</h3>
+<img src="../assets/projects/pds/district-analysis.png"
+style="width:100%;margin-bottom:20px;border-radius:10px;">
+
+</body>
+
+</html>
